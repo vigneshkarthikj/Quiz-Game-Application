@@ -1,0 +1,79 @@
+[
+  {
+    "id": 1,
+    "question": "Which programming language is known as the 'mother of all languages' due to its influence on C++, Java, and C#?",
+    "options": [
+      "A. Fortran",
+      "B. C",
+      "C. Assembly",
+      "D. ALGOL"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 2,
+    "question": "What is the primary function of the CPU (Central Processing Unit) in a computer?",
+    "options": [
+      "A. To store permanent data",
+      "B. To display images on the screen",
+      "C. To perform calculation and execute instructions",
+      "D. To connect the computer to the internet"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 3,
+    "question": "In the context of computer networking, what does 'IP' stand for?",
+    "options": [
+      "A. Internet Protocol",
+      "B. Intranet Process",
+      "C. Internal Pointer",
+      "D. Instant Portal"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 4,
+    "question": "Which of the following is NOT a fundamental concept of Object-Oriented Programming (OOP)?",
+    "options": [
+      "A. Encapsulation",
+      "B. Compilation",
+      "C. Inheritance",
+      "D. Polymorphism"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 5,
+    "question": "Which data structure operates on a Last-In, First-Out (LIFO) basis?",
+    "options": [
+      "A. Queue",
+      "B. Linked List",
+      "C. Stack",
+      "D. Tree"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 6,
+    "question": "What is the time complexity of searching for an element in a balanced Binary Search Tree (BST) in the worst case?",
+    "options": [
+      "A. O(1)",
+      "B. O(n)",
+      "C. O(n log n)",
+      "D. O(log n)"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": 7,
+    "question": "Which protocol is used to securely transfer web pages over the internet?",
+    "options": [
+      "A. HTTP",
+      "B. FTP",
+      "C. HTTPS",
+      "D. SMTP"
+    ],
+    "answer": "C"
+  }
+]
